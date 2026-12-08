@@ -13,7 +13,7 @@
 
 ## Esperando tu decisión
 1. Dominio crisalidas.ar: esperar que esté a tu nombre (2 o 3 días). Después: registros DNS, registro TXT de verificación, dominio en Pages y archivo CNAME.
-2. Audios de comprensión auditiva: todos los ejercicios del índice tienen audio (26). Los nuevos ejercicios se graban cuando los apruebes.
+2. Audios de comprensión auditiva: 29 ejercicios con audio (EP01 a EP16 y los del piloto). Los nuevos se graban cuando los apruebes.
 3. Página de administración para agregar palabras y frases: decidir cómo se exporta la lista.
 4. Tiempos y cantidades oficiales del examen N5: verificar con la fuente oficial.
 

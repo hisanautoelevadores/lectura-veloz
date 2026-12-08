@@ -946,6 +946,96 @@
         "EP13_4.mp3",
         "EP13_5.mp3"
       ]
+    },
+    {
+      "id": "EP14",
+      "tipo": "発話表現",
+      "tema": "Pedir indicaciones",
+      "titulo": "Pedir indicaciones",
+      "pregunta": "¿Qué dice la persona para pedir indicaciones?",
+      "guion": [
+        [
+          "Narrador",
+          "みちが わからない ひとが います。なんと いいますか。"
+        ]
+      ],
+      "opciones": [
+        "Disculpe, ¿me puede indicar el camino?",
+        "Hasta luego.",
+        "Muchas gracias por la comida.",
+        "Buen provecho."
+      ],
+      "respuesta": 0,
+      "explicacion": "Se pide indicar el camino (すみません、みちを おしえて ください).",
+      "audio": "audio/chokai/EP14.mp3",
+      "clips": [
+        "EP14_1.mp3"
+      ]
+    },
+    {
+      "id": "EP15",
+      "tipo": "発話表現",
+      "tema": "Llegar tarde",
+      "titulo": "Llegar tarde",
+      "pregunta": "¿Qué dice el hombre al llegar tarde?",
+      "guion": [
+        [
+          "Narrador",
+          "おとこの ひとが おくれて きました。なんと いいますか。"
+        ]
+      ],
+      "opciones": [
+        "Perdón por llegar tarde.",
+        "Buen viaje.",
+        "Felicidades.",
+        "Bienvenido a casa."
+      ],
+      "respuesta": 0,
+      "explicacion": "Al llegar tarde se pide disculpas (おくれて すみません).",
+      "audio": "audio/chokai/EP15.mp3",
+      "clips": [
+        "EP15_1.mp3"
+      ]
+    },
+    {
+      "id": "EP16",
+      "tipo": "即時応答",
+      "tema": "Comentar el calor",
+      "titulo": "Comentar el calor",
+      "pregunta": "¿Qué dice el hombre?",
+      "guion": [
+        [
+          "Narrador",
+          "おんなの ひとが いいます。"
+        ],
+        [
+          "Mujer",
+          "きょうは とても あついですね。"
+        ],
+        [
+          "Hombre",
+          "はい、とても あついです。"
+        ],
+        [
+          "Narrador",
+          "おとこの ひとは なんと いいますか。"
+        ]
+      ],
+      "opciones": [
+        "Sí, hace mucho calor.",
+        "No, hace frío.",
+        "Hasta mañana.",
+        "Me gusta la playa."
+      ],
+      "respuesta": 0,
+      "explicacion": "Confirma lo que dijo la mujer (はい、とても あついです).",
+      "audio": "audio/chokai/EP16.mp3",
+      "clips": [
+        "EP16_1.mp3",
+        "EP16_2.mp3",
+        "EP16_3.mp3",
+        "EP16_4.mp3"
+      ]
     }
   ]
 }
