@@ -21,10 +21,10 @@
 - JLPT N5: cantidades y tiempos oficiales sin verificar. El sitio oficial jlpt.jp no se pudo abrir desde la sesión (el dominio no resuelve). Hay que revisar a mano las preguntas de muestra.
 - Lectura en español: 305 palabras y 300 frases. Objetivo cumplido; revisar con un lector.
 - Práctica JLPT: ampliar vocabulario, gramática y lectura. Revisar las explicaciones en español.
-- Frases en hiragana (Leer en movimiento, nivel 5): 94 frases, cada una con su banda de edad. Pendiente: llegar a unas 100.
-- Hiragana: 299 palabras con dibujo (69 para 3–5, 117 para 6–7, 113 para 8–10). Katakana: 78 (solo desde 6 años). Revisar las palabras ambiguas y los emojis según el teléfono.
+- Frases en hiragana (Leer en movimiento, nivel 5): 100 frases, cada una con su banda de edad. Objetivo cumplido; revisar con un lector.
+- Hiragana: 299 palabras con dibujo. Katakana: 92 (solo desde 6 años). Revisar las palabras ambiguas y los emojis según el teléfono.
 - Kanji: los seis grados de primaria cargados (1026 kanji con lecturas y significado). Los grados 2 a 6 se verificaron por dentro (cantidades, repetidos, formato y sin solapamiento); la comparación con la lista oficial del MEXT está pendiente porque el sitio no se pudo abrir desde la sesión.
-- Kanji: 586 palabras de ejemplo de 4.º a 6.º grado en data/kana/kanji-palabras.json, sin dibujo todavía (hay que agregar un emoji a cada una para usarlas en los ejercicios de dibujo). Pendiente: el kanji en Leer en movimiento y el furigana en las opciones.
+- Kanji: 586 palabras de ejemplo de 4.º a 6.º grado en data/kana/kanji-palabras.json. De ellas, 31 ya tienen dibujo y entran en la actividad de dibujo; las demás quedan sin dibujo. Pendiente: dibujo para las demás, el kanji en Leer en movimiento y el furigana en las opciones.
 
 ## Código por hacer
 - Soroban, hecho: armar y leer con números de hasta 99 y 999 (selector de nivel), y ejercicio Dictado (la app dice el número y el alumno lo arma).
@@ -44,7 +44,8 @@
 - Soroban, hecho: en la resta, primero se bajan las tierras y después se sube el cielo, con el índice (orden de la técnica básica, 9 → 8 → 3).
 - Soroban, hecho: nota aparte "Variante opcional (abriendo los dedos)" en la lección de resta, aclarando que es una variante de docentes y que la técnica base usa el índice para los dos movimientos.
 - Soroban, hecho: lecciones de suma y de resta de dos cifras (Aprender), de izquierda a derecha: primero las decenas y después las unidades, con las mismas reglas de una cifra. El orden sigue el documento de sumas y restas de varias cifras; la fuente citada (material del MEXT) no pudo abrirse desde la sesión, así que falta verificarla. Comprobadas las 7.335 operaciones y en el navegador.
-- Soroban, pendiente: práctica de dos cifras en Ejercicios (con niveles y candados), y después dos cifras con números de tres cifras, y multiplicación de varias cifras (orden todavía sin confirmar).
+- Soroban, hecho: práctica de suma y de resta de dos cifras en Ejercicios, con dos niveles (el segundo número con una o con dos cifras). Probada con 20 operaciones en el navegador.
+- Soroban, pendiente: práctica de tres cifras y multiplicación de varias cifras (orden todavía sin confirmar).
 - Diferencia a recordar: en kana los kanji y el katakana están bloqueados sin opción (la escritura lo exige); en soroban el bloqueo tiene opción a seguir (es avance).
 - Soroban: separar en dos partes, Aprender (explicaciones paso a paso) y Ejercicios (práctica), propuesta del usuario.
 - Soroban: revisar con material japonés el orden de los movimientos (quitar primero o llevar primero); por ahora se usa quitar primero.

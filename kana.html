@@ -357,6 +357,12 @@ const FRASES = [
   { h: 'もし はやく おわったら、 あそびに いっても いい です。', es: 'Si terminás temprano, podés ir a jugar.', b: 3 },
   { h: 'ひこうき が そら を とんで います。', es: 'Un avión vuela en el cielo.', b: 3 },
   { h: 'おとうさん は あした、 しゅっちょう します。', es: 'Papá viaja por trabajo mañana.', b: 3 },
+  { h: 'やまに ゆきが つもって います。', es: 'Hay nieve acumulada en la montaña.', b: 2 },
+  { h: 'ははは りょうりを するのが すきです。', es: 'A mamá le gusta cocinar.', b: 2 },
+  { h: 'ちいさな いぬが わたしの ほうに はしって きました。', es: 'Un perrito corrió hacia mí.', b: 3 },
+  { h: 'ともだちと がっこうへ あるいて いきました。', es: 'Fui caminando a la escuela con un amigo.', b: 2 },
+  { h: 'まどの そとで とりが うたって います。', es: 'Afuera de la ventana canta un pájaro.', b: 3 },
+  { h: 'おおきな きの したで やすみました。', es: 'Descansamos debajo de un árbol grande.', b: 3 },
 ];
 // Katakana solo desde los 6 años (banda 2 en adelante). Para 3-5 años siempre hiragana.
 function escActual() { const b = Perfil.actual().banda || 1; return (ajustes.esc === 'k' || ajustes.esc === 'j') && b >= 2 ? ajustes.esc : 'h'; }
